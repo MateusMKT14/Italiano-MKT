@@ -108,7 +108,7 @@
       if(!b.k){var w=document.createElement('div');w.className='wt';w.textContent='Áudio em preparação';c.appendChild(w);box.appendChild(c);return}
       var act=document.createElement('div');act.className='act';
       var au=document.createElement('audio');au.controls=true;au.preload='metadata';au.src=fileOf(it,bi);
-      var a=document.createElement('a');a.className='dl';a.textContent='Baixar';a.href=fileOf(it,bi);a.setAttribute('download',it.name+' - '+b.f+'.mp4');
+      var a=document.createElement('a');a.className='dl';a.textContent='Baixar';a.href=fileOf(it,bi).replace('.mp4','.ogg');a.setAttribute('download',it.name+' - '+b.f+'.ogg');
       var du=document.createElement('span');du.className='dur';du.textContent='';au.addEventListener('loadedmetadata',function(){if(isFinite(au.duration))du.textContent=Math.round(au.duration)+' s'});
       act.appendChild(au);act.appendChild(du);act.appendChild(a);
       c.appendChild(act);box.appendChild(c);
